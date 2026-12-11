@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vespera Roasters — Specialty Coffee &amp; Architectural Tasting Room</title>
+  <meta name="description" content="Small-batch micro-lot coffee roastery and architectural tasting room. Precision pour-overs, single-origin espresso, and sensory flights." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+
+  <!-- Editorial Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-brand">VESPERA</span>
+      <div class="preloader-line"><span></span></div>
+      <span id="preloader-count" class="mono-tag">0%</span>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Hairline -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Subtle Film Grain Overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Floating Frosted Navbar -->
+  <header id="main-nav" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-mark">V</span>
+        <span class="logo-text">Vespera</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#philosophy">Craft</a>
+        <a href="#menu">Menu</a>
+        <a href="#spaces">Portfolio</a>
+        <a href="#brew-lab">Brew Lab</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="tray-toggle" class="btn-ghost-pill" aria-label="Open tasting tray">
+          <span>Tray</span>
+          <span id="tray-count" class="tray-badge">0</span>
+        </button>
+        <button class="btn-copper-pill" data-open-reserve>Reserve Tasting</button>
+        <button id="mobile-menu-btn" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav-drawer" class="mobile-drawer">
+      <a href="#philosophy">Craft &amp; Origins</a>
+      <a href="#menu">Signature Menu</a>
+      <a href="#spaces">Architectural Portfolio</a>
+      <a href="#brew-lab">Extraction Lab</a>
+      <a href="#visit">Tasting Room</a>
+      <button class="btn-copper-pill full-w" data-open-reserve>Reserve Tasting</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION (Dark Atmospheric Canvas) -->
+    <section id="hero" class="hero">
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow hero-animate">
+            <span class="dot"></span>
+            <span class="mono-tag">EST. 2021 · MICRO-LOT ROASTERY</span>
+          </div>
+          <h1 class="hero-title hero-animate">
+            Architecture in <br />
+            <em>Every Extraction.</em>
+          </h1>
+          <p class="hero-subtitle hero-animate">
+            We roast high-elevation single-estate coffees to highlight terroir, clarity, and sweetness—served inside a quiet brutalist-oak tasting bar.
+          </p>
+          <div class="hero-cta-row hero-animate">
+            <a href="#menu" class="btn-copper-lg">Explore Seasonal Menu</a>
+            <button class="btn-outline-lg" data-open-reserve>Book Sensory Flight</button>
+          </div>
+
+          <div class="hero-metrics hero-animate">
+            <div class="metric-item">
+              <span class="metric-num">1,950<small>m</small></span>
+              <span class="metric-label">Avg. Harvest Altitude</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-num">93.4<small>°C</small></span>
+              <span class="metric-label">Precision Water Temp</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-num">48<small>hrs</small></span>
+              <span class="metric-label">Roast-to-Bar Window</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-animate">
+          <div class="hero-image-frame">
+            <img
+              src="https://img.magnific.com/premium-photo/still-life-dark-mood-with-flying-coffee-beans_189661-122.jpg?semt=ais_hybrid&w=740&q=80"
+              alt="Roasted specialty coffee beans suspended in dark studio lighting"
+              onerror="this.style.opacity='0'"
+            />
+            <div class="hero-scrim"></div>
+            <div class="hero-floating-card">
+              <span class="mono-tag">CURRENT HARVEST</span>
+              <p>Panama Boquete Gesha · Lot #04</p>
+              <span class="notes-mini">Jasmine · Bergamot · White Peach</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PHILOSOPHY & ROASTING CRAFT (Warm Editorial Light) -->
+    <section id="philosophy" class="section-light philosophy">
+      <div class="container">
+        <div class="split-editorial">
+          <div class="split-left reveal">
+            <span class="section-kicker mono-tag">01 / THE PHILOSOPHY</span>
+            <h2 class="section-heading">
+              Lightly roasted to let the <em>origin speak</em>, never the drum.
+            </h2>
+          </div>
+          <div class="split-right reveal">
+            <p class="lead-copy">
+              Every green lot arrives through direct-trade partnerships with washing stations in Huila, Nyeri, and Boquete. We profile each roast on cast-iron drums using real-time infrared bean-probe telemetry—preserving delicate floral aromatics while developing syrupy cane-sugar structure.
+            </p>
+            <div class="craft-pillars">
+              <div class="pillar">
+                <span class="mono-tag">01</span>
+                <h4>Direct Micro-Lots</h4>
+                <p>Traceable to individual farm parcels above 1,700 meters.</p>
+              </div>
+              <div class="pillar">
+                <span class="mono-tag">02</span>
+                <h4>Remineralized Water</h4>
+                <p>Custom magnesium-balanced water tailored for clarity.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SIGNATURE MENU (Dark Atmospheric Surface) -->
+    <section id="menu" class="section-dark menu-section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker mono-tag">02 / CURATED MENU</span>
+            <h2 class="section-heading light">Seasonal Pour &amp; Espresso Bar</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Menu categories">
+            <button class="filter-pill is-active" data-category="all">All</button>
+            <button class="filter-pill" data-category="pour-over">Pour-Over</button>
+            <button class="filter-pill" data-category="espresso">Espresso Bar</button>
+            <button class="filter-pill" data-category="seasonal">Seasonal &amp; Cold</button>
+          </div>
+        </div>
+
+        <div id="menu-grid" class="menu-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ARCHITECTURAL PORTFOLIO BENTO GRID (Warm Editorial Light) -->
+    <section id="spaces" class="section-light portfolio-section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker mono-tag">03 / VISUAL PORTFOLIO</span>
+            <h2 class="section-heading">Spaces, Vessels &amp; Rituals</h2>
+          </div>
+          <p class="header-aside">Click any frame to inspect the craft in full resolution.</p>
+        </div>
+
+        <div class="bento-grid">
+          <figure class="bento-card bento-wide reveal" data-title="The Oak &amp; Concrete Tasting Bar">
+            <img
+              src="https://images.squarespace-cdn.com/content/v1/5d6d67f2387da800015dc00e/e242ea2f-e67f-4991-85bc-6c07b48bcc73/Jude_WetCoffee_-6.jpg"
+              alt="Minimalist specialty coffee shop interior with warm wood counter and daylight"
+              loading="lazy"
+            />
+            <figcaption>
+              <span class="mono-tag">INTERIOR ARCHITECTURE</span>
+              <h3>The Oak &amp; Daylight Tasting Bar</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-card bento-tall reveal" data-title="Precision Chemex Pour-Over Ritual">
+            <img
+              src="http://chemexcoffeemaker.com/cdn/shop/collections/chemex-classic-3cup-detail.png?v=1791890986"
+              alt="Gooseneck kettle pouring hot water into a glass Chemex pour-over brewer"
+              loading="lazy"
+            />
+            <figcaption>
+              <span class="mono-tag">MANUAL EXTRACTION</span>
+              <h3>Chemex Pour-Over</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-card reveal" data-title="9-Bar Naked Portafilter Extraction">
+            <img
+              src="https://cdn.shopify.com/s/files/1/0078/7582/1620/files/pullingespresso-body1-min.jpg?v=1624989808"
+              alt="Barista pulling a rich espresso shot into a white ceramic cup"
+              loading="lazy"
+            />
+            <figcaption>
+              <span class="mono-tag">ESPRESSO CALIBRATION</span>
+              <h3>9-Bar Extraction</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-card reveal" data-title="Microfoam Rosetta Craft">
+            <img
+              src="https://perfectdailygrind.com/wp-content/uploads/2016/12/latte5-e1480891181985.jpg"
+              alt="Close-up of rosetta latte art poured into a ceramic cup"
+              loading="lazy"
+            />
+            <figcaption>
+              <span class="mono-tag">TEXTURE &amp; BALANCE</span>
+              <h3>Silky Microfoam Art</h3>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-card bento-wide-sm reveal" data-title="Small-Batch Tactile Roastery Packaging">
+            <img
+              src="https://www.zenpack.us/blog/wp-content/uploads/2025/07/coffee-cover-ok-1-1920x1024.jpg"
+              alt="Artisan coffee bean bags and brass scoop on marble counter"
+              loading="lazy"
+            />
+            <figcaption>
+              <span class="mono-tag">PACKAGING DESIGN</span>
+              <h3>Compostable Micro-Lot Bags</h3>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE BREW LAB CALCULATOR (Dark Atmospheric Surface) -->
+    <section id="brew-lab" class="section-dark brew-lab">
+      <div class="container">
+        <div class="brew-lab-wrapper reveal">
+          <div class="brew-lab-info">
+            <span class="section-kicker mono-tag">04 / EXTRACTION LAB</span>
+            <h2 class="section-heading light">Dial In Your Home Brew</h2>
+            <p class="lab-desc">
+              Select your brewer and adjust your dry coffee dose to mirror our bar's exact extraction recipes.
+            </p>
+
+            <div class="brew-methods" role="group" aria-label="Brewing methods">
+              <button class="brew-method-btn is-active" data-method="v60">Hario V60</button>
+              <button class="brew-method-btn" data-method="chemex">Chemex</button>
+              <button class="brew-method-btn" data-method="espresso">Espresso</button>
+              <button class="brew-method-btn" data-method="aeropress">AeroPress</button>
+            </div>
+
+            <div class="dose-control">
+              <div class="dose-label-row">
+                <label for="dose-slider">Coffee Dose</label>
+                <span id="dose-value" class="mono-tag copper-text">20g</span>
+              </div>
+              <input id="dose-slider" type="range" min="12" max="45" value="20" step="1" />
+            </div>
+          </div>
+
+          <div class="brew-telemetry-panel">
+            <div class="telemetry-card">
+              <span class="mono-tag">TOTAL WATER / YIELD</span>
+              <strong id="calc-water">320g</strong>
+            </div>
+            <div class="telemetry-card">
+              <span class="mono-tag">BREW RATIO</span>
+              <strong id="calc-ratio">1 : 16</strong>
+            </div>
+            <div class="telemetry-card">
+              <span class="mono-tag">WATER TEMP</span>
+              <strong id="calc-temp">93°C / 199°F</strong>
+            </div>
+            <div class="telemetry-card">
+              <span class="mono-tag">GRIND PROFILE</span>
+              <strong id="calc-grind">Medium-Fine (600μm)</strong>
+            </div>
+            <div class="telemetry-card">
+              <span class="mono-tag">BLOOM / INFUSION</span>
+              <strong id="calc-bloom">50g for 40s</strong>
+            </div>
+            <div class="telemetry-card">
+              <span class="mono-tag">TARGET DRAWDOWN</span>
+              <strong id="calc-time">2:45 – 3:05</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. VISIT & FOOTER (Warm Editorial + Dark Footer) -->
+    <section id="visit" class="section-light visit-section">
+      <div class="container">
+        <div class="visit-card reveal">
+          <div class="visit-details">
+            <span class="section-kicker mono-tag">05 / TASTING ROOM</span>
+            <h2 class="section-heading">Experience the Omakase Coffee Bar.</h2>
+            <p class="lead-copy">
+              Join us for a guided 3-course sensory flight featuring washed, honey, and anaerobic lots brewed tableside.
+            </p>
+            <div class="visit-grid">
+              <div>
+                <span class="mono-tag">HOURS</span>
+                <p>Tue – Sun · 07:30 – 19:00</p>
+              </div>
+              <div>
+                <span class="mono-tag">LOCATION</span>
+                <p>412 Atelier Row, Design District</p>
+              </div>
+              <div>
+                <span class="mono-tag">CONTACT</span>
+                <p>hello@vesperaroasters.com</p>
+              </div>
+            </div>
+            <button class="btn-copper-lg" data-open-reserve>Reserve Your Seat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">Vespera Roasters</span>
+        <p>Crafted for clarity, sweetness, and quiet mornings.</p>
+      </div>
+      <div class="footer-meta mono-tag">
+        <span>© 2026 VESPERA ROASTERS</span>
+        <span>SMALL-BATCH SPECIALTY COFFEE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tasting Tray Slide-Over Drawer -->
+  <div id="tray-backdrop" class="drawer-backdrop"></div>
+  <aside id="tray-drawer" class="tray-drawer" aria-label="Tasting Tray">
+    <div class="drawer-header">
+      <div>
+        <span class="mono-tag">YOUR FLIGHT</span>
+        <h3>Tasting Tray</h3>
+      </div>
+      <button id="tray-close" class="icon-close" aria-label="Close tray">&times;</button>
+    </div>
+    <div id="tray-items" class="drawer-body"></div>
+    <div class="drawer-footer">
+      <div class="tray-total-row">
+        <span>Estimated Total</span>
+        <strong id="tray-total">$0.00</strong>
+      </div>
+      <button id="tray-checkout" class="btn-copper-lg full-w" disabled>Send Order to Bar</button>
+    </div>
+  </aside>
+
+  <!-- Reservation Modal -->
+  <div id="reserve-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="reserve-title">
+    <div class="modal-card">
+      <button id="reserve-close" class="icon-close modal-x" aria-label="Close reservation modal">&times;</button>
+      <span class="mono-tag">OMAKASE TASTING BAR</span>
+      <h3 id="reserve-title">Reserve a Sensory Flight</h3>
+      <p class="modal-sub">45-minute guided tasting of three seasonal micro-lots.</p>
+      <form id="reserve-form" class="reserve-form">
+        <div class="form-group">
+          <label for="res-name">Full Name</label>
+          <input id="res-name" type="text" placeholder="Elena Vance" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-date">Date</label>
+            <input id="res-date" type="date" required />
+          </div>
+          <div class="form-group">
+            <label for="res-guests">Guests</label>
+            <select id="res-guests">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="4">4 Guests</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn-copper-lg full-w">Confirm Reservation</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="modal-overlay lightbox-overlay" role="dialog" aria-modal="true">
+    <div class="lightbox-content">
+      <button id="lightbox-close" class="icon-close lightbox-x" aria-label="Close image">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="mono-tag"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
